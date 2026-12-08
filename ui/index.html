@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Roll Call!!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation stays visible while JavaScript switches the main screen. -->
+    <aside>
+      <a class="brand" href="#home">
+        roll
+        <br />
+        call
+        <span>!!</span>
+      </a>
+      <span class="edition">THE ATTENDANCE CLUB</span>
+      <nav aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <span class="online">● Local & offline</span>
+        <button id="quit" class="quiet">Exit application ↗</button>
+        <small>
+          Built by Mayir,
+          <br />
+          Aamnah & Aiman :)
+        </small>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span id="breadcrumb">YOUR CAMPUS, ALTERNATE UNIVERSE</span>
+        <span class="pill">CLASSROOM / 01</span>
+      </header>
+      <div id="content"></div>
+      <footer>
+        SHOW UP. STAND OUT.
+        <span>ROLL CALL!! © 2026</span>
+      </footer>
+    </main>
+    <!-- A live status region announces save results and validation problems. -->
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

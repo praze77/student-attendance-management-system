@@ -988,6 +988,20 @@ void viewAlerts() {
     }
 }
 
+// A streak counts consecutive full-credit sessions. BEFORE excuses also earn
+// full credit in our existing file format, so they count toward this streak.
+int calculateStreak(double attendance[MAX_STUDENTS][MAX_SESSIONS],
+                    int studentIndex, int sessionCount) {
+    int streak = 0;
+    for (int session = sessionCount - 1; session >= 0; session--) {
+        if (attendance[studentIndex][session] != 1.0) break;
+        streak++;
+    }
+    return streak;
+}
+
+// The desktop program includes the same functions but supplies its own entry point.
+#ifndef ROLL_CALL_DESKTOP
 int main() {
     Student students[MAX_STUDENTS];
     double attendance[MAX_STUDENTS][MAX_SESSIONS];
@@ -1067,3 +1081,4 @@ int main() {
 
     return 0;
 }
+#endif
