@@ -1,0 +1,12 @@
+# Per-user and classroom data
+students.txt
+attendance.txt
+requests.txt
+alerts.txt
+backup-before-demo-*/
+
+# Local editor settings and generated binaries
+.vscode/
+*.exe
+!/Roll Call.exe
+!/Roll Call Console/Roll Call Console.exe

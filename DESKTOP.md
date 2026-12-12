@@ -6,7 +6,7 @@ Keep `ui/` beside the executable. The existing students, attendance, requests, a
 
 ## Build and understand
 
-Run `./build-desktop.ps1` in PowerShell with the existing MSYS2 compiler. The console application still builds with `g++ main.cpp -o main.exe`.
+Build in PowerShell with a C++17 MinGW-w64 `g++` compiler on `PATH` (MSYS2 UCRT64 is tested). From the repository folder, run `.\build-desktop.ps1`. To build the separate console version, run `.\build-console.ps1` from `Roll Call Console/`.
 
 - `main.cpp`: original console program, shared record functions, calculations, and the new streak function.
 - `desktop.cpp`: starts the local server and desktop window, validates GUI actions, calls C++ calculations and storage functions, and returns JSON.
@@ -20,4 +20,4 @@ This remains a supervised classroom project without authentication. Local activi
 
 ## Validation
 
-`desktop-test.cpp` exercises record validation, attendance percentages, streak breaks and restoration, corrections, bonuses, forecasts, and persistence. Compile it with `g++ desktop-test.cpp -std=c++17 -static -lws2_32 -lshell32 -o desktop-test.exe` and run it only from an empty temporary directory.
+`desktop-test.cpp` exercises record validation, attendance percentages, streak breaks and restoration, corrections, bonuses, forecasts, and persistence. Compile it with `g++ desktop-test.cpp -std=c++17 -static -lws2_32 -lshell32 -o desktop-test.exe` and run it only from an empty temporary directory. The test executable and its generated data files should not be committed.
